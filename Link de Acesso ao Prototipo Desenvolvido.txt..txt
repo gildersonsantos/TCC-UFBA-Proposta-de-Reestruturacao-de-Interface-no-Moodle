@@ -1,0 +1,5 @@
+Olá! Você pode acessar e visualizar o protótipo desenvolvido na plataforma Lovable pelo link abaixo:
+
+https://lovable.dev/projects/b8eae7a3-d70a-4775-8ea2-1e0c943a427c?magic_link=mc_2eb27ce3-5869-4b86-8422-93f7e5c7d25e
+
+O protótipo demonstra propostas de acessibilidade e melhorias de interface aplicadas ao Moodle.
